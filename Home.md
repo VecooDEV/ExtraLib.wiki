@@ -1,5 +1,5 @@
 Welcome to the ExtraLib wiki!
 
-The library is used for my mods and contains convenient methods for working with server content, do not be afraid to use my library for your developments, it is quite reliable. Also do not update the library if the mod that depends on it was not updated later than this library, since the library does not assume the content of legacy code, but can contain it with annotation.
+ExtraLib is a shared library used by my Minecraft mods. It provides utilities for working with server features, configuration files, databases, and GUIs. You’re welcome to use it in your own projects.
 
-For help using this library, visit my [discord](https://discord.gg/VSGEVagRPq) and ask a question.
+For help using ExtraLib, join my [Discord server](https://discord.gg/VSGEVagRPq) and ask a question.
